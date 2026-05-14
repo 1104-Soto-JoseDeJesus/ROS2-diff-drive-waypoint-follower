@@ -1,4 +1,4 @@
-#Jose De Jesus Soto
+
 # ROS 2 Differential Drive Waypoint Follower
 
 This project is a ROS 2 Python simulation of a differential drive robot following 2D waypoints.
