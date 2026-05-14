@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# ROS 2 / colcon build folders
+build/
+install/
+log/
+
+# VS Code
+.vscode/
+
+# System files
+.DS_Store
+
+# Temporary files
+*.tmp
